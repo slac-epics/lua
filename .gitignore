@@ -6,6 +6,7 @@ bin/
 cfg/
 /db/
 dbd/
+/iocsh/
 html/
 include/
 lib/
@@ -15,5 +16,24 @@ envPaths
 dllPath.bat
 auto_settings.sav*
 auto_positions.sav*
-RELEASE.local
-.iocsh_history
+built_*.req
+dbl-all.txt
+*.sav*
+scan1Menu.sav
+compile_commands.json
+.cache/
+#*.local
+.loglogin
+.iocsh-history*
+
+# Jekyll build artifacts
+_site/
+.jekyll-cache/
+.metadata/
+Gemfile.lock
+.bundle/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log

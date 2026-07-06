@@ -21,14 +21,12 @@ MODULE = LUA
 # Set CHECK_RELEASE to NO to disable checking completely.
 # Set CHECK_RELEASE to WARN to perform consistency checking but
 #   continue building even if conflicts are found.
-# WARN (not YES): the only "conflicts" are the /cds vs /reg symlink aliases of
-# the same physical PCDS tree (asyn was built referencing /reg paths).
-CHECK_RELEASE = WARN
+CHECK_RELEASE = YES
 
 # Set this when you only want to compile this application
 #   for a subset of the cross-compiled target architectures
 #   that Base is built for.
-#CROSS_COMPILER_TARGET_ARCHS = vxWorks-ppc32
+CROSS_COMPILER_TARGET_ARCHS = 
 
 # To install files into a location other than $(TOP) define
 #   INSTALL_LOCATION here.

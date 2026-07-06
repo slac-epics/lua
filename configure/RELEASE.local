@@ -1,0 +1,13 @@
+# RELEASE.local
+# Pulls EPICS_SITE_TOP / EPICS_MODULES / BASE_MODULE_VERSION from the shared
+# PCDS RELEASE_SITE, then pins this module's support deps.
+-include $(TOP)/../../RELEASE_SITE
+-include $(TOP)/RELEASE_SITE
+-include $(TOP)/../../RELEASE_SITE.check
+
+ASYN_MODULE_VERSION = R4.42-1.0.0
+ASYN = $(EPICS_MODULES)/asyn/$(ASYN_MODULE_VERSION)
+
+# EPICS_BASE last so it sorts last in the DB/DBD/INCLUDE/LIB search paths
+EPICS_BASE = $(EPICS_SITE_TOP)/base/$(BASE_MODULE_VERSION)
+-include $(TOP)/../../EPICS_BASE.check
